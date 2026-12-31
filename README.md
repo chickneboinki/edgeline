@@ -1,0 +1,24 @@
+# Edgeline Picks And Props
+
+What I need to do is re-create the mobile app I made my screen recording and did a video and I need to re-create it as a website. I need this website to like fully linked thing all the feature features single features and where it pulls information all the beds live all of that that type of stuff. It’s just a helper better whatever you go to call it.
+
+This project was built with [Lovable](https://lovable.dev).
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/58897d28-e127-47b9-b2d8-f80d3f652c98).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
